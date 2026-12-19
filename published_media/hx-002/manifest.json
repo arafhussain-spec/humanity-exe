@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-002",
+  "folder": "published_media/hx-002",
+  "classification": "original_satire",
+  "caption": "The weekend is apparently a maintenance window.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "50329ad740a4cda422d00f21e636f9d70c76aead592d51a624aab6a00f1490b5",
+  "fingerprint": "bd0724f2dced1e3c801f0b3b10686c0e6e3203ebf012e393db9ae6f859f38d98",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "7ea49c262c2dbe01b7aa158ce2c8eefefb608bf63a600e22f4c49bf974c43d57"
+  }
+}
