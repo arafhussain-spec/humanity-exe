@@ -1,4 +1,4 @@
-# humanity.exe_
+# humanity.exe
 
 **Intelligent species. Questionable programming.**
 
@@ -13,13 +13,13 @@ English-language original satire; deadpan, observational and humane. The graphic
 Content series: Bug Report · System Error · Patch Notes · Feature or Bug? · Species Log · Feature Request.
 
 - [Brand kit](brand/GUIDELINES.md) and [profile artwork](brand/profile.png)
-- [60-post editorial catalog](automation/catalog.json) (53 single-image posts and seven two-slide carousels)
+- [60-post editorial catalog](automation/catalog.json) (51 single-image posts and nine two-slide carousels; observational-depth editorial revision)
 - [Story and Reel concept bank](docs/STORIES-AND-REELS.md)
 - [Instagram activation and recovery guide](docs/SETUP.md)
 
 ## Operating status
 
-**Instagram publication is deliberately disabled until the owner creates the separate professional account, provides the correct restricted authorization, and explicitly approves activation.** No credentials are included. No Instagram publication is made by deploying this repository.
+**Instagram publication is authorized for [@humanity.exe__](https://www.instagram.com/humanity.exe__/) and scheduled daily at 18:37 Türkiye time (15:37 UTC).** Credentials are stored only in repository secrets. Deployment alone does not publish a post; the guarded publishing workflow is the only automated path to Meta.
 
 Approved posts render to original 1080 × 1350 JPEGs from reusable layouts. Captions explicitly frame the work as satire. No paid AI service or always-running server is required.
 
@@ -48,7 +48,7 @@ Local previews at `preview/` are ignored by Git. Once activated, the public JPEG
 | `automation/render.py` | Local, deterministic graphic generation |
 | `automation/pipeline.cjs` | Ledger, editorial gate, claim, publish and recovery |
 | `automation/instagram.cjs` | Strict official Meta API client |
-| `automation/state.json` | Independent publication ledger (initially empty) |
+| `automation/state.json` | Independent publication ledger |
 | `.github/workflows/` | Preview, verification, publishing, CI |
 | `tests/` | Mocked integration and safety tests |
 
