@@ -1,4 +1,13 @@
 {
   "schema": 1,
-  "posts": {}
+  "posts": {
+    "hx-001": {
+      "status": "in_flight",
+      "fingerprint": "5cc7c271229b61a327f003a85d49101e9312f2118faf59750ca5dec70a55d5b9",
+      "content_sha256": "fb89a47452516b795fa5cd247178ffafed1fdf4d74f233a6e0d776eb923bb6c7",
+      "manifest_sha256": "166152dc4f0445319ac4fd7f1728685ba65063a5e3dada52965fcdd0a057cdf0",
+      "run_id": "50465566461",
+      "claimed_at": "2026-12-19T08:30:55.459Z"
+    }
+  }
 }

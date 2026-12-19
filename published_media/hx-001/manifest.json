@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "hx-001",
+  "folder": "published_media/hx-001",
+  "classification": "original_satire",
+  "caption": "An unofficial bug tracker for the human condition. No one has the source code.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "fb89a47452516b795fa5cd247178ffafed1fdf4d74f233a6e0d776eb923bb6c7",
+  "fingerprint": "5cc7c271229b61a327f003a85d49101e9312f2118faf59750ca5dec70a55d5b9",
+  "media": [
+    "01.jpg",
+    "02.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "ff5f94fe2ed870f548eb86a9002f5617104097ed56ba1a438bedb5d61c4ba6f1",
+    "02.jpg": "b36508607957aa71eb199c5435733514b99fc5352daf7bee01355073e2280cbe"
+  }
+}
