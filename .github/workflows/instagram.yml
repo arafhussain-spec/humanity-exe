@@ -16,6 +16,11 @@ on:
         type: boolean
         required: true
         default: false
+      second_live_test:
+        description: One-time authorized second publication of hx-002 on 19 December 2026 only
+        type: boolean
+        required: true
+        default: false
 concurrency:
   group: humanity-exe-publication
   cancel-in-progress: false
@@ -35,6 +40,7 @@ jobs:
       IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
       VERIFY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
       FIRST_LIVE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true }}
+      SECOND_LIVE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.second_live_test == true }}
       LIVE: ${{ (vars.HUMANITY_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish')) || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true) }}
     steps:
       - uses: actions/checkout@v4
@@ -46,6 +52,13 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
       - run: npm test
+      - name: Validate mutually exclusive manual launch exception
+        if: env.SECOND_LIVE_TEST == 'true'
+        run: |
+          if [ "$FIRST_LIVE_TEST" = "true" ]; then
+            echo 'The launch exceptions are mutually exclusive.'
+            exit 1
+          fi
       - name: First live test requires a pristine publication ledger
         if: env.FIRST_LIVE_TEST == 'true'
         run: node -e "const s=require('./automation/state.json'); if(Object.keys(s.posts).length!==0) throw Error('First-live-test requires an empty ledger; never repeat it.');"
