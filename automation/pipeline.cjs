@@ -53,20 +53,6 @@ function istanbulDay(value){
 function canPublishToday(state,now=new Date()){
  return !Object.values(state.posts).some(x=>x.status==='published'&&istanbulDay(x.published_at)===istanbulDay(now));
 }
-// Owner-authorized launch-day exception. No scheduled run or later date can use it.
-// Both claim and publish must independently validate the same exact second item.
-function canPublishPost(state,post,now=new Date(),secondTest=process.env.SECOND_LIVE_TEST==='true',runId=process.env.GITHUB_RUN_ID){
- if(!secondTest)return canPublishToday(state,now);
- const first=state.posts['hx-001'],second=state.posts['hx-002'];
- const eligible=post?.id==='hx-002'&&istanbulDay(now)==='2026-12-19'&&
-   first?.status==='published'&&istanbulDay(first.published_at)==='2026-12-19'&&
-   /^\d+$/.test(runId||'')&&(
-     (!second&&Object.keys(state.posts).length===1)||
-     (second?.status==='in_flight'&&second.run_id===runId&&Object.keys(state.posts).length===2)
-   );
- if(!eligible)throw Error('Launch-day second publication exception is unavailable or already used.');
- return true;
-}
 function nextPost(state,catalog){
  const pending=Object.entries(state.posts).find(([,x])=>x.status==='in_flight');
  if(pending)throw Error('Unreconciled claim '+pending[0]+'. Inspect Instagram before another attempt.');
@@ -101,7 +87,7 @@ function prepare(live){
  const {catalog,state}=checked();
  const post=nextPost(state,catalog);
  if(!post){console.log('Queue exhausted. Nothing published.');return false}
- if(live&&!canPublishPost(state,post)){console.log('Istanbul daily cap reached. Nothing published.');return false}
+ if(live&&!canPublishToday(state)){console.log('Istanbul daily cap reached. Nothing published.');return false}
  if(live&&(process.env.HUMANITY_AUTOPUBLISH!=='true'||!/^\d+$/.test(process.env.GITHUB_RUN_ID||'')))throw Error('Live preparation requires explicit enablement and GitHub run identity.');
  const dir=path.join(ROOT,live?'published_media':'preview',post.id);
  if(live&&fs.existsSync(dir))throw Error('Archive already exists; inspect it before claiming.');
@@ -124,7 +110,7 @@ async function publish(){
  const {catalog,state}=checked(),current=read(path.join(AUTO,'current.json'));
  const post=catalog.find(p=>p.id===current.id),entry=state.posts[current.id];
  if(!post||entry?.status!=='in_flight'||entry.run_id!==process.env.GITHUB_RUN_ID)throw Error('No matching current publication claim.');
- if(!canPublishPost(state,post))throw Error('Istanbul daily cap reached; reconcile claim without publishing.');
+ if(!canPublishToday(state))throw Error('Istanbul daily cap reached; reconcile claim without publishing.');
  const repo=process.env.GITHUB_REPOSITORY,commit=process.env.MEDIA_COMMIT;
  if(!/^[\w.-]+\/humanity-exe$/.test(repo||'')||!/^[a-f0-9]{40}$/.test(commit||''))throw Error('Invalid media host or commit.');
  const folder=path.join(ROOT,'published_media',post.id);
@@ -171,4 +157,4 @@ async function main(){
  }
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
-module.exports={checkCatalog,checkState,istanbulDay,canPublishToday,canPublishPost,nextPost,objectHash,fingerprint,verifyArchive};
+module.exports={checkCatalog,checkState,istanbulDay,canPublishToday,nextPost,objectHash,fingerprint,verifyArchive};
