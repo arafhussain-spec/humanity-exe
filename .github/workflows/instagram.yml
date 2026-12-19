@@ -11,6 +11,11 @@ on:
         required: true
         default: preview
         options: [preview, verify, publish]
+      first_live_test:
+        description: Allow the first manual publication only, with the daily schedule still disabled
+        type: boolean
+        required: true
+        default: false
 concurrency:
   group: humanity-exe-publication
   cancel-in-progress: false
@@ -23,12 +28,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
-      HUMANITY_AUTOPUBLISH: ${{ vars.HUMANITY_AUTOPUBLISH }}
+      # Effective per-run authorization; scheduled runs still require the repository variable.
+      HUMANITY_AUTOPUBLISH: ${{ (vars.HUMANITY_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish')) || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true) }}
       IG_API_MODE: ${{ vars.IG_API_MODE }}
       IG_API_VERSION: ${{ vars.IG_API_VERSION }}
       IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
       VERIFY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
-      LIVE: ${{ vars.HUMANITY_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish') }}
+      FIRST_LIVE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true }}
+      LIVE: ${{ (vars.HUMANITY_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish')) || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -39,6 +46,9 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
       - run: npm test
+      - name: First live test requires a pristine publication ledger
+        if: env.FIRST_LIVE_TEST == 'true'
+        run: node -e "const s=require('./automation/state.json'); if(Object.keys(s.posts).length!==0) throw Error('First-live-test requires an empty ledger; never repeat it.');"
       - name: Verify exact authorized brand account before any claim
         if: env.LIVE == 'true' || env.VERIFY_ONLY == 'true'
         env:
@@ -48,7 +58,7 @@ jobs:
       - name: Refuse explicit publish if activation is disabled
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && env.LIVE != 'true'
         run: |
-          echo 'Live publication requires explicit HUMANITY_AUTOPUBLISH=true after approval.'
+          echo 'Live publication requires HUMANITY_AUTOPUBLISH=true or the explicitly checked first-live-test on an empty ledger.'
           exit 1
       - name: Render preview without any account credentials
         if: env.LIVE != 'true' && env.VERIFY_ONLY != 'true'
