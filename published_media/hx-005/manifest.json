@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "hx-005",
+  "folder": "published_media/hx-005",
+  "classification": "original_satire",
+  "caption": "An early finish can become evidence that the original deadline was too generous. Notice who receives the benefit when a system becomes more efficient.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "e090c732d0926d54adfa951b4c5747ae7085afaf806196cd6f8cc56438ed7b6a",
+  "fingerprint": "2d00b71f8a45a5a0661ac1596132a78ecc9cff49ad4ee80ed5b7cc637dd67f20",
+  "media": [
+    "01.jpg",
+    "02.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "dcf71deb7afa34fd9bcf1b01cdd21f04aed444d0bf7f50ba3ec47ba51d0d4c5d",
+    "02.jpg": "74013ad4a2ea708f2f02d67ad9c13d7415e317d1488e5df4e4432b14c1e34abb"
+  }
+}
