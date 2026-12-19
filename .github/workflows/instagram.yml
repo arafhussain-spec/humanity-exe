@@ -16,6 +16,11 @@ on:
         type: boolean
         required: true
         default: false
+      fourth_live_test:
+        description: One-time authorized fourth publication of hx-004 on 19 December 2026 only
+        type: boolean
+        required: true
+        default: false
 concurrency:
   group: humanity-exe-publication
   cancel-in-progress: false
@@ -35,6 +40,7 @@ jobs:
       IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
       VERIFY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
       FIRST_LIVE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true }}
+      FOURTH_LIVE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.fourth_live_test == true }}
       LIVE: ${{ (vars.HUMANITY_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish')) || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && inputs.first_live_test == true) }}
     steps:
       - uses: actions/checkout@v4
