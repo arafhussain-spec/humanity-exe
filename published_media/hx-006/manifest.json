@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-006",
+  "folder": "published_media/hx-006",
+  "classification": "original_satire",
+  "caption": "The calendar counts the appointment itself. It rarely includes the mental perimeter we build around it.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "e832edaf42ecce79bded10186d0e4ef5f73a840f3573182078c33aa23c75f404",
+  "fingerprint": "190bf3520d0999f1dde867c54237b0c016a37f8ac3eda2ad6cb2214df96f9b83",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "03a690cf9c7d1692812e79dfe98b111e33c7d6ed2f7285ec29ed1560aab9f0b3"
+  }
+}
