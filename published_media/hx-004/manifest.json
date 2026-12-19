@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "hx-004",
+  "folder": "published_media/hx-004",
+  "classification": "original_satire",
+  "caption": "Some features were replaced by recurring payments.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "558f759368f262dc6b6a9185558337132c9f56167505ce5fbf71d0015f548e05",
+  "fingerprint": "6f3eec7fac1578dcb2149a1d0cc8663cd9aa9a2429fa34ae6310d9eaec1ef150",
+  "media": [
+    "01.jpg",
+    "02.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "a2cbd172e81cdce977ba999530bd3a83df1576ca35f5f6b75fe20c6ec4e15790",
+    "02.jpg": "206723b5782757cfe6aacd3c174813c6127f3d640774aef1a162449fcea3ea25"
+  }
+}
