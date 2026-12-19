@@ -1,0 +1,33 @@
+name: Editorial and rendering checks
+on:
+  push:
+    paths:
+      - 'automation/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - 'package.json'
+      - '.github/workflows/**'
+  pull_request:
+    paths:
+      - 'automation/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - 'package.json'
+      - '.github/workflows/**'
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: npm test
+      - run: python automation/render.py --all

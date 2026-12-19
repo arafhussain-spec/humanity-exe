@@ -1,0 +1,669 @@
+[
+  {
+    "id": "hx-001",
+    "series": "MANIFESTO",
+    "slides": [
+      "Intelligent species. Questionable programming.",
+      "Welcome to humanity.exe. Satire, not a diagnosis."
+    ],
+    "status": "SYSTEM ONLINE",
+    "caption": "An unofficial bug tracker for the human condition. No one has the source code.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-002",
+    "series": "BUG REPORT",
+    "slides": [
+      "We spend five days earning money and two days recovering from it."
+    ],
+    "status": "UNRESOLVED",
+    "caption": "The weekend is apparently a maintenance window.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-003",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "Sleep.exe failed. A conversation from 2014 is still running."
+    ],
+    "status": "PROCESS ACTIVE",
+    "caption": "The brain keeps backups of exactly the files you wanted to delete.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-004",
+    "series": "PATCH NOTES",
+    "slides": [
+      "Adulthood v2.0: more freedom, less free time.",
+      "Childhood: unlimited questions. Adulthood: unlimited passwords."
+    ],
+    "status": "UPDATE INSTALLED",
+    "caption": "Some features were replaced by recurring payments.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-005",
+    "series": "FEATURE OR BUG?",
+    "slides": [
+      "We invented tools to save time. Then filled the saved time with more work."
+    ],
+    "status": "RESULT INCONCLUSIVE",
+    "caption": "Efficiency is not necessarily leisure.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-006",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Humans put a clock on every wall and complain they have no time."
+    ],
+    "status": "OBSERVATION RECORDED",
+    "caption": "Timekeeping got excellent reviews. Time management remains in beta.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-007",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "An undo button for things said out loud."
+    ],
+    "status": "PENDING APPROVAL",
+    "caption": "A five-second grace period would prevent a surprising number of imaginary disasters.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-008",
+    "series": "MEMORY ERROR",
+    "slides": [
+      "Forgot the password. Remembered an awkward goodbye from 2009."
+    ],
+    "status": "BACKUP RESTORED",
+    "caption": "Unrequested archive recovery.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-009",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "Bought a productivity app. Lost an afternoon setting it up."
+    ],
+    "status": "OPTIMISATION PENDING",
+    "caption": "Your work is now organised by colour. It is still not done.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-010",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Earthlings ask “How are you?” while walking away."
+    ],
+    "status": "PROTOCOL DETECTED",
+    "caption": "Small talk has remarkably strict time limits.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-011",
+    "series": "BUG REPORT",
+    "slides": [
+      "A meeting to decide whether we need another meeting."
+    ],
+    "status": "DEPENDENCY LOOP",
+    "caption": "No decisions were harmed in the making of this calendar invitation.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-012",
+    "series": "PATCH NOTES",
+    "slides": [
+      "The latest update added notifications for notifications.",
+      "And a weekly email about the notifications you ignored."
+    ],
+    "status": "VERSION UNKNOWN",
+    "caption": "There is now an icon reminding you about the previous icon.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-013",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "Opened the fridge to see whether the plot had changed."
+    ],
+    "status": "NO NEW CONTENT",
+    "caption": "The same cheese. The same existential question.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-014",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "A filter for remembering why you walked into a room."
+    ],
+    "status": "REQUEST QUEUED",
+    "caption": "The hallway appears to erase the current task.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-015",
+    "series": "SPECIES LOG",
+    "slides": [
+      "We have four different ways to say we are leaving before actually leaving."
+    ],
+    "status": "SHUTDOWN DELAYED",
+    "caption": "The doorway is a conversational extension.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-016",
+    "series": "BUG REPORT",
+    "slides": [
+      "The more unread emails you have, the less useful the word “urgent” becomes."
+    ],
+    "status": "PRIORITY COLLISION",
+    "caption": "When everything is blinking red, even red becomes background.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-017",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "You rehearsed the entire phone call. They didn't answer."
+    ],
+    "status": "SIMULATION COMPLETE",
+    "caption": "Real-world execution has been postponed indefinitely.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-018",
+    "series": "PATCH NOTES",
+    "slides": [
+      "The group chat has introduced twelve new topics before answering the first question."
+    ],
+    "status": "THREAD LOST",
+    "caption": "A highly social form of non-resolution.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-019",
+    "series": "FEATURE OR BUG?",
+    "slides": [
+      "We buy notebooks to become more organised. Then need a notebook to track the notebooks."
+    ],
+    "status": "RECURSION DETECTED",
+    "caption": "A stationery-based feedback loop.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-020",
+    "series": "SPECIES LOG",
+    "slides": [
+      "The most elaborate travel ritual is packing items you know you won't use."
+    ],
+    "status": "REDUNDANCY ENABLED",
+    "caption": "Every bag contains at least one imaginary version of its owner.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-021",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "A “no further questions” setting for alarms."
+    ],
+    "status": "REQUEST LOGGED",
+    "caption": "The fifth snooze is a negotiation, not a schedule.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-022",
+    "series": "BUG REPORT",
+    "slides": [
+      "We pay for internet access and then buy an app to stop us using it."
+    ],
+    "status": "INVOICE GENERATED",
+    "caption": "Attention has become something we subscribe to and something we defend.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-023",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "Too tired to do anything. Too restless to do nothing."
+    ],
+    "status": "CONFLICTING INPUTS",
+    "caption": "Two processes compete for the same evening.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-024",
+    "series": "PATCH NOTES",
+    "slides": [
+      "Friendship as an adult now includes comparing calendar availability.",
+      "“Let's meet soon” has been moved to the shared backlog."
+    ],
+    "status": "SYNC REQUIRED",
+    "caption": "The affection remains. The logistics have escalated.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-025",
+    "series": "SPECIES LOG",
+    "slides": [
+      "The human species sometimes apologises to furniture after bumping into it."
+    ],
+    "status": "MANNERS DETECTED",
+    "caption": "Politeness has apparently escaped its intended target audience.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-026",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "Read receipts for instructions given to your future self."
+    ],
+    "status": "DELIVERY UNCONFIRMED",
+    "caption": "Past-you wrote a very confident plan. Present-you has questions.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-027",
+    "series": "BUG REPORT",
+    "slides": [
+      "We use “just one more episode” as a unit of time."
+    ],
+    "status": "ESTIMATE INVALID",
+    "caption": "A unit with no universally agreed upper bound.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-028",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "A simple reply was delayed until it became an apology."
+    ],
+    "status": "QUEUE OVERFLOW",
+    "caption": "The longer the email sits, the more elaborate the greeting.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-029",
+    "series": "SPECIES LOG",
+    "slides": [
+      "People carry umbrellas so the weather can change its mind."
+    ],
+    "status": "FORECAST AMBIGUOUS",
+    "caption": "A small portable wager against the sky.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-030",
+    "series": "FEATURE OR BUG?",
+    "slides": [
+      "Your phone remembers twenty birthdays. You remember one, and it belongs to someone you haven't seen in years."
+    ],
+    "status": "MIXED STORAGE",
+    "caption": "Human memory has an eccentric filing system.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-031",
+    "series": "PATCH NOTES",
+    "slides": [
+      "The home office comes with a commute directly into more work."
+    ],
+    "status": "LOCATION UPDATED",
+    "caption": "The office is closed. The laptop disagrees.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-032",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "Ordered a meal in five minutes. Spent forty minutes choosing which meal to order."
+    ],
+    "status": "SELECTION BOTTLENECK",
+    "caption": "The delivery app is fast. The decision engine isn't.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-033",
+    "series": "BUG REPORT",
+    "slides": [
+      "We measure a day by the tasks we finished, then forget to count the parts we enjoyed."
+    ],
+    "status": "METRIC INCOMPLETE",
+    "caption": "Not everything worth keeping fits in a checklist.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-034",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "A low-battery warning before you agree to another commitment."
+    ],
+    "status": "REQUEST QUEUED",
+    "caption": "A calendar can have space when your energy does not.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-035",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Humans own clothes for special occasions and spend those occasions worrying about the clothes."
+    ],
+    "status": "DRESS CODE ACTIVE",
+    "caption": "A remarkably complicated relationship with fabric.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-036",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "There are three browser tabs explaining how to focus, and none of them is helping you focus."
+    ],
+    "status": "MULTITASKING DETECTED",
+    "caption": "Research may be the most respectable form of delay.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-037",
+    "series": "FEATURE OR BUG?",
+    "slides": [
+      "We turn hobbies into side hustles, then look for hobbies to escape the side hustles."
+    ],
+    "status": "LOOP DETECTED",
+    "caption": "Some things can be enjoyable without becoming businesses.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-038",
+    "series": "PATCH NOTES",
+    "slides": [
+      "A silent mode for the phrase “we need to talk.”",
+      "Actual conversation: usually much shorter than the trailer."
+    ],
+    "status": "UPDATE REQUESTED",
+    "caption": "The message is five words. The imagination writes a trilogy.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-039",
+    "series": "BUG REPORT",
+    "slides": [
+      "The laundry contains more decisions than the outfit."
+    ],
+    "status": "TASK EXPANDED",
+    "caption": "Sort, wash, dry, fold, repeat. The wardrobe is a subscription to chores.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-040",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Earthlings have a room where they keep bags containing other bags."
+    ],
+    "status": "ARCHIVE FOUND",
+    "caption": "A deeply recursive domestic ecosystem.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-041",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "A new password requires an old password you forgot."
+    ],
+    "status": "ACCESS DENIED",
+    "caption": "The security system has become a memory test.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-042",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "Bring back the ability to finish an afternoon without photographing it."
+    ],
+    "status": "FEATURE RESTORATION",
+    "caption": "A moment can exist without a record.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-043",
+    "series": "BUG REPORT",
+    "slides": [
+      "The recipe says twenty minutes. It does not mention finding the lid."
+    ],
+    "status": "DEPENDENCY MISSING",
+    "caption": "The cooking time assumes a more organised kitchen than ours.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-044",
+    "series": "PATCH NOTES",
+    "slides": [
+      "The elevator now includes a button that lets us feel we are making it arrive faster."
+    ],
+    "status": "INTERFACE UPDATED",
+    "caption": "Sometimes the button is less important than having something to press.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-045",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Humans watch videos of people cleaning instead of cleaning."
+    ],
+    "status": "OBSERVATION RECORDED",
+    "caption": "A clean-looking form of procrastination.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-046",
+    "series": "FEATURE OR BUG?",
+    "slides": [
+      "Our schedules contain pockets of time that are technically free but too small for anything useful."
+    ],
+    "status": "FRAGMENTED SPACE",
+    "caption": "The ten minutes before a call belong to neither work nor rest.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-047",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "Spent twenty minutes looking for glasses while wearing glasses."
+    ],
+    "status": "SEARCH FAILED",
+    "caption": "The device required for finding the device was available all along.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-048",
+    "series": "BUG REPORT",
+    "slides": [
+      "We can send a message across the world in seconds and still need three days to say “yes.”"
+    ],
+    "status": "LATENCY DETECTED",
+    "caption": "Technology sped up delivery, not decision-making.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-049",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "A quiet mode for unsolicited advice."
+    ],
+    "status": "PENDING APPROVAL",
+    "caption": "Some conversations need an ear, not a troubleshooting guide.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-050",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Humans put “do not disturb” on a phone and then disturb themselves with the phone."
+    ],
+    "status": "BOUNDARY LOOP",
+    "caption": "The gatekeeper and the intruder are the same person.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-051",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "The task took four minutes. Avoiding it took four days."
+    ],
+    "status": "EXECUTION DELAYED",
+    "caption": "Time estimates are occasionally missing a unit for dread.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-052",
+    "series": "PATCH NOTES",
+    "slides": [
+      "The weekend update includes errands compatible with the weekday update.",
+      "Suggested setting: leave one small thing unfinished on purpose."
+    ],
+    "status": "MAINTENANCE WINDOW",
+    "caption": "Sunday is trying to be both a holiday and a project manager.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-053",
+    "series": "BUG REPORT",
+    "slides": [
+      "We expect friendship to survive distance, calendars and terrible reply times. Sometimes it does."
+    ],
+    "status": "RESILIENCE DETECTED",
+    "caption": "Not every imperfect system is broken.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-054",
+    "series": "FEATURE REQUEST",
+    "slides": [
+      "A warning when your online shopping cart is really a bad afternoon."
+    ],
+    "status": "REQUEST LOGGED",
+    "caption": "A little pause before purchasing the imaginary improved version of yourself.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-055",
+    "series": "SPECIES LOG",
+    "slides": [
+      "Earthlings announce that they hate drama, often in dramatic ways."
+    ],
+    "status": "CONTRADICTION FOUND",
+    "caption": "The species is fond of emphatic declarations.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-056",
+    "series": "SYSTEM ERROR",
+    "slides": [
+      "The alarm went off. In a dream, you turned it off. In real life, it kept going."
+    ],
+    "status": "INPUT MISROUTED",
+    "caption": "Two realities were briefly sharing one notification.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-057",
+    "series": "FEATURE OR BUG?",
+    "slides": [
+      "We fill silence with music, videos and podcasts, then pay to experience silence."
+    ],
+    "status": "MODE CONFLICT",
+    "caption": "Quiet is both a default setting and a luxury feature.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "signal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-058",
+    "series": "BUG REPORT",
+    "slides": [
+      "The promise “I'll remember” has never required a backup."
+    ],
+    "status": "RELIABILITY UNKNOWN",
+    "caption": "Confidence is a poor substitute for a written reminder.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "terminal",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-059",
+    "series": "PATCH NOTES",
+    "slides": [
+      "Humanity has improved its maps. It is still deciding where it wants to go."
+    ],
+    "status": "NAVIGATION ENABLED",
+    "caption": "Better directions do not automatically provide a destination.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  },
+  {
+    "id": "hx-060",
+    "series": "MANIFESTO",
+    "slides": [
+      "We are unfinished software. That is not necessarily a defect.",
+      "Keep noticing. Keep questioning. Keep a little humour."
+    ],
+    "status": "STILL IN DEVELOPMENT",
+    "caption": "There is room for updates. Thanks for debugging with us.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+    "theme": "cream",
+    "classification": "original_satire"
+  }
+]

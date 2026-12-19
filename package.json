@@ -1,0 +1,11 @@
+{
+  "name": "humanity-exe",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "preview": "node automation/pipeline.cjs preview",
+    "render-all": "python automation/render.py --all"
+  },
+  "engines": { "node": ">=22" }
+}

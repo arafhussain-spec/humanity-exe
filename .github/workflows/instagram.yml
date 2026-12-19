@@ -1,0 +1,106 @@
+name: Humanity.exe Instagram publisher
+on:
+  schedule:
+    # Proposed slot: 18:37 Istanbul (UTC+3). Disabled until explicit activation.
+    - cron: '37 15 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Preview, verify target account, or publish next reviewed post
+        type: choice
+        required: true
+        default: preview
+        options: [preview, verify, publish]
+concurrency:
+  group: humanity-exe-publication
+  cancel-in-progress: false
+permissions:
+  contents: write
+  issues: write
+jobs:
+  publisher:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || vars.HUMANITY_AUTOPUBLISH == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      HUMANITY_AUTOPUBLISH: ${{ vars.HUMANITY_AUTOPUBLISH }}
+      IG_API_MODE: ${{ vars.IG_API_MODE }}
+      IG_API_VERSION: ${{ vars.IG_API_VERSION }}
+      IG_EXPECTED_USERNAME: ${{ vars.IG_EXPECTED_USERNAME }}
+      VERIFY_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'verify' }}
+      LIVE: ${{ vars.HUMANITY_AUTOPUBLISH == 'true' && (github.event_name == 'schedule' || inputs.mode == 'publish') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: npm test
+      - name: Verify exact authorized brand account before any claim
+        if: env.LIVE == 'true' || env.VERIFY_ONLY == 'true'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node automation/pipeline.cjs verify
+      - name: Refuse explicit publish if activation is disabled
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && env.LIVE != 'true'
+        run: |
+          echo 'Live publication requires explicit HUMANITY_AUTOPUBLISH=true after approval.'
+          exit 1
+      - name: Render preview without any account credentials
+        if: env.LIVE != 'true' && env.VERIFY_ONLY != 'true'
+        run: npm run preview
+      - name: Save preview for owner review
+        if: env.LIVE != 'true' && env.VERIFY_ONLY != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: humanity-preview
+          path: preview/
+          retention-days: 7
+          if-no-files-found: ignore
+      - name: Render, verify, and commit in-flight claim plus public JPEGs
+        if: env.LIVE == 'true'
+        id: claim
+        run: |
+          set -eu
+          git config user.name "Humanity.exe publisher"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f automation/current.json
+          node automation/pipeline.cjs claim
+          if [ ! -f automation/current.json ]; then
+            echo "has_post=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git add automation/state.json automation/current.json published_media/
+          git commit -m "Humanity.exe: claim next reviewed publication"
+          git push
+          echo "has_post=true" >> "$GITHUB_OUTPUT"
+          echo "MEDIA_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Publish via official Meta API only
+        if: env.LIVE == 'true' && steps.claim.outputs.has_post == 'true'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node automation/pipeline.cjs publish
+      - name: Persist confirmed publication
+        if: env.LIVE == 'true' && steps.claim.outputs.has_post == 'true'
+        run: |
+          git add automation/state.json
+          git commit -m "Humanity.exe: record confirmed publication"
+          git push
+      - name: Report failure once; do not retry an uncertain publication
+        if: failure() && env.LIVE == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -eu
+          TITLE="Humanity.exe publishing exception"
+          EXISTING=$(gh issue list --repo "$REPO" --state open --search "$TITLE in:title" --json number,title --jq 'map(select(.title == "Humanity.exe publishing exception")) | length')
+          if [ "$EXISTING" = "0" ]; then
+            gh issue create --repo "$REPO" --title "$TITLE" --body "Publication stopped safely. Check the ledger, account identity and workflow log. Do not rerun an uncertain publish. $RUN_URL"
+          fi
