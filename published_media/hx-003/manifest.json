@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-003",
+  "folder": "published_media/hx-003",
+  "classification": "original_satire",
+  "caption": "The brain keeps backups of exactly the files you wanted to delete.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "9b542fcbdc0c58188b9c564a29e1653ff50c9d3cd51b230f0e0ea4b9ec3ccda4",
+  "fingerprint": "d333dd018f1e1e4e884f3c02131ba4e28381bc8b805a7bb8927123c3a659e1dc",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "bdbce23534d8b37747db57ddb6756182bd52c18ee4ec7ea03e084985dcb488b9"
+  }
+}
