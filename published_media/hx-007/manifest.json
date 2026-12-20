@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-007",
+  "folder": "published_media/hx-007",
+  "classification": "original_satire",
+  "caption": "Think of the advice you kept asking for until someone finally agreed with you. A search can be for reassurance rather than an answer.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "0341dce5145b41c9dc8e42bc2e88b3d7565b6e6a98f0df93948a3aef03318ff7",
+  "fingerprint": "3297e82977ea793837845ae0a7385d024f31152fb3146568a4a68392225b0311",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "be810191ede5a6ff33643bb15f32a9d41f22852174019af7a57a18205128fdf6"
+  }
+}
