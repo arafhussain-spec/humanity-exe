@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-008",
+  "folder": "published_media/hx-008",
+  "classification": "original_satire",
+  "caption": "Memories aren't a neutral inventory of everything that happened. The same ordinary room can become a landmark because of what occurred inside it.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "1ebdd4c9eb1b944373bd963bb5e9efb678bb404dbc97df1f437c36c956e1fb37",
+  "fingerprint": "d00722ebd68263e470ec29080c3c244edd4689e898ea0740bd7dff869367a109",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "212d7f1fd191a6011221b9b280fe5d5a260cc688786665ff57e1ed3d11da2bb2"
+  }
+}
