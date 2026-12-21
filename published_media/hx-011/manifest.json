@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-011",
+  "folder": "published_media/hx-011",
+  "classification": "original_satire",
+  "caption": "Agreement can look remarkably like action when nobody has been assigned responsibility.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "efed676c35370b23c5f646913abee4686c1c8f40a5104d61940b428f28c61142",
+  "fingerprint": "7495d24cfe41d256282271687b2a9d8604feb92412153319de4878369422edd8",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "bdbaaaf5694c40828b8ec2e38d55c5167ecfd7869d362b83b021abe9d4e5763b"
+  }
+}
