@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-009",
+  "folder": "published_media/hx-009",
+  "classification": "original_satire",
+  "caption": "Making a plan can offer all the satisfaction of moving forward, without the risk of actually producing something that could disappoint us.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "1d335e0f5948d2cb8815778f4b69a6e8b0ac6600dea48a5de981448b886c560d",
+  "fingerprint": "cc895639caa6823d619213ef6c952f8d919b46ed79e44d66f587e0dd15bf6c38",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "9ed494c328d64335fc2f81483dbc998854d88c5a6b377356b2858d6e38ec9cb7"
+  }
+}
