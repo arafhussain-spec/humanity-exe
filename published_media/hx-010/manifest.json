@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-010",
+  "folder": "published_media/hx-010",
+  "classification": "original_satire",
+  "caption": "It isn't the wording that determines how much truth a question can hold. It's whether the person who asked has made room for the answer.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "cb7ae5af6cfa3bc8abbec87e356f423b83829b5546f21993c9805fb380627a10",
+  "fingerprint": "54bde43c6dc5ad0777f7029833d1f0e0cf685d06566b69959a0b0301eb00a42b",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "917e530a701d46d02a396667bc6a6946bca5c73d9d9fdf8cd768cede9644669c"
+  }
+}

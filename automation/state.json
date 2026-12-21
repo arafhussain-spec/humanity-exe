@@ -90,6 +90,14 @@
       "claimed_at": "2026-12-21T13:30:49.155Z",
       "media_id": "18427437826155439",
       "published_at": "2026-12-21T13:31:08.472Z"
+    },
+    "hx-010": {
+      "status": "in_flight",
+      "fingerprint": "54bde43c6dc5ad0777f7029833d1f0e0cf685d06566b69959a0b0301eb00a42b",
+      "content_sha256": "cb7ae5af6cfa3bc8abbec87e356f423b83829b5546f21993c9805fb380627a10",
+      "manifest_sha256": "5a638db986365f77bc9b8fe72784a55ade32c7a2e2ea3b923dbbc6bae7350e70",
+      "run_id": "50850999948",
+      "claimed_at": "2026-12-21T16:52:23.556Z"
     }
   }
 }
