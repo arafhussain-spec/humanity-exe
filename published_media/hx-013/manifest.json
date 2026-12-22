@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-013",
+  "folder": "published_media/hx-013",
+  "classification": "original_satire",
+  "caption": "The interface is familiar, the outcome predictable. Sometimes repeating the action is easier than naming what we actually need.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "9542f1c3ad7ad4eb5ac311473c28e42361a6b606ca4cac23a59d215909659ba6",
+  "fingerprint": "ca0e62af346a37ad84894c97768e12d62cd51ca47e70aa2367ca6ebed0b88d46",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "e2036c0007bdfc4bb58bc2b53516f7bf5836e3387d05b3feceace52889027641"
+  }
+}
