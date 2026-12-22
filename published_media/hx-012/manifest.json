@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "hx-012",
+  "folder": "published_media/hx-012",
+  "classification": "original_satire",
+  "caption": "Sometimes a communication is designed as much for a future dispute as for the person receiving it today.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "062b1f38a3b2d55c97daf10ce7be7f875754484a047e92b127c799ae91b45d77",
+  "fingerprint": "327f2cf688b1de55d09be1fb6cae476e5abd379b5ffd6179cea6d116c5c1b54b",
+  "media": [
+    "01.jpg",
+    "02.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "ef57d6ce67fbcd634c82fbc716a89d2455c84ea6884ef6fe625223346f35e5d1",
+    "02.jpg": "89593f6958ffa386b6e828c8c426be10cd9119647dc86ec56c09f1c32f080276"
+  }
+}
