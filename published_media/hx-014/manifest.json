@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-014",
+  "folder": "published_media/hx-014",
+  "classification": "original_satire",
+  "caption": "We may not need directions immediately. We may first need proof that the confusion is shared and that we aren't failing at something everyone else understands.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "dd0c89747e0f165fec2fb067eac4b0e7b8f5c34b3701bd51085f62d7f49ba3fc",
+  "fingerprint": "23e5ee04771f88f58a97f8998f41bda3ec0c6774ac2fb1c47cd35f0b4f340b94",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "5d264b9df976cd4a8cff43f662e5c5637cd5e7d6f355e39c8826536d24f07f1f"
+  }
+}
