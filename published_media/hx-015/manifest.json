@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-015",
+  "folder": "published_media/hx-015",
+  "classification": "original_satire",
+  "caption": "A goodbye puts an invisible time limit on conversation. The thing we avoided saying all evening now has one last opportunity to be said.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "73231f467e21251aa5311e766dd5c279cf7d24e4f9ad758ca38cc861c51de2d9",
+  "fingerprint": "3b9ae47b18a35d75d27c2714019108a4b2076f53f708d75925cae75233ce1335",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "c0cab1f04074658b9869df243cff8c04023eae9e9658dfb15ae8663bc28f9524"
+  }
+}
