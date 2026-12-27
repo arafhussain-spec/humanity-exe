@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-017",
+  "folder": "published_media/hx-017",
+  "classification": "original_satire",
+  "caption": "Before sending, we read as the writer. Afterwards, we start guessing how someone else might read the very same sentence.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "8afff24d93edc0533079d3b6757fff8dcb236e4f82ff974cfe835bde6e0dcfe2",
+  "fingerprint": "390ac586ddca7075a91d68e28c8c14f314d565cfdac74a4965fcd6b53bbc9791",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "9f9b4c97e0e5a305472974b093eec782e8f1a4a8a990a1b0cbf8b175991100e1"
+  }
+}
