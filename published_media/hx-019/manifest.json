@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-019",
+  "folder": "published_media/hx-019",
+  "classification": "original_satire",
+  "caption": "Buying the tools of a new identity is easier than beginning the work that would test whether it fits.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "db4fc5cb480f7825b6f2049848b5e61f838ae61df0736f81f179fe3ce6d6f549",
+  "fingerprint": "5b89ba188ab8e4ed29898e931bbf82aa0a2783434f2841d88fc1ee1780c2c233",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "a8e8fc80d064dbbfed06b3610bdfb896f73398b895160e3773da46fede953071"
+  }
+}
