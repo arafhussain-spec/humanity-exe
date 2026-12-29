@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-018",
+  "folder": "published_media/hx-018",
+  "classification": "original_satire",
+  "caption": "Sometimes silence is a shared decision not to enter an uncomfortable conversation. The joke gives everyone a socially acceptable way back in.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "463f4c9f54ecf3e3611509c1fe91e1dd022a676d535a2872eb3c3896d08bbb5f",
+  "fingerprint": "67727c0ea4903b390adade097afb6bfa1cacda1315184472a8efddd8cda41bce",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "9583b3e75185fc0369771474068493e7a8fbf1348d39f06f22964b4e867e340c"
+  }
+}
