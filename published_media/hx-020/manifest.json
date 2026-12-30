@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-020",
+  "folder": "published_media/hx-020",
+  "classification": "original_satire",
+  "caption": "A small suitcase is a negotiation between the life we actually live and all the lives we think might happen next week.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "63d660f53c8f5ff07a06d70432d8e2fdbc744500845db9098b3757e76c3fb37c",
+  "fingerprint": "14079b2878b180c63d5fa50f6eec190a10baa932b0773e81ca908a3c9d1c01ba",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "ad4f221a8b5b600c2d0d925d08bfa7872e168acfb6d9f1a9fd11664cc9466018"
+  }
+}
