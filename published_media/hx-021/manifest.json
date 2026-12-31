@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "hx-021",
+  "folder": "published_media/hx-021",
+  "classification": "original_satire",
+  "caption": "A plan is often a contract made by one mental state and enforced against another.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "426b0340f411afd8ad2cf7cd3de74f6fe77b3930df32d8c5bb855f92343f71f4",
+  "fingerprint": "d16ddb43ebcb010ac1d728d8573dd21bacfc13c3b8b805d2391cebfcf4758d13",
+  "media": [
+    "01.jpg",
+    "02.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "4144a37903903317e767d3924113560e6550ba08b5c43f6fc9fbb40bed480677",
+    "02.jpg": "2c5643528ceea85a6e0b636c50c52d064e3290a4e6279964a09729c7d14826c6"
+  }
+}
