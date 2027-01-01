@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "hx-022",
+  "folder": "published_media/hx-022",
+  "classification": "original_satire",
+  "caption": "The first product sells access; the second sells boundaries. Convenience creates a new problem when access becomes the default.\n\nOriginal fictional systems satire.\n#humanityexe #socialsatire #humancondition",
+  "content_sha256": "13108e3df6dea5509edf1946f07574538c39b7e0a937e7edad2cfa2822e90ea7",
+  "fingerprint": "7ee33117472edf316a642f681ae2313b72453d4127ba20b803d56293518f819b",
+  "media": [
+    "01.jpg"
+  ],
+  "media_sha256": {
+    "01.jpg": "9e24c61a782413736107113b969ae85cb6eaaa3d7adb82bca1c8ec72144b12ef"
+  }
+}
