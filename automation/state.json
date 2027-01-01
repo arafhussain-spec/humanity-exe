@@ -212,12 +212,14 @@
       "published_at": "2026-12-31T21:30:36.958Z"
     },
     "hx-022": {
-      "status": "in_flight",
+      "status": "published",
       "fingerprint": "7ee33117472edf316a642f681ae2313b72453d4127ba20b803d56293518f819b",
       "content_sha256": "13108e3df6dea5509edf1946f07574538c39b7e0a937e7edad2cfa2822e90ea7",
       "manifest_sha256": "a90ffbd8ea85bd49319f08cbef7107f0176493b48ea2c447d6026a02e5df4ffa",
       "run_id": "53204621514",
-      "claimed_at": "2027-01-01T21:47:54.532Z"
+      "claimed_at": "2027-01-01T21:47:54.532Z",
+      "media_id": "18134281660845796",
+      "published_at": "2027-01-01T21:48:10.999Z"
     }
   }
 }
